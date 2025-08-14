@@ -1,0 +1,1057 @@
+[
+  {
+    "commodity": "<ast>*</ast> Cheese (made from pasteurized milk), soft ripened or semi-soft",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 490
+  },
+  {
+    "commodity": "<ast>*</ast> Shell eggs",
+    "commodity_category": "Eggs",
+    "agg_score": 450
+  },
+  {
+    "commodity": "<ast>*</ast> Cheese (made from pasteurized milk), fresh soft or soft unripened",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 430
+  },
+  {
+    "commodity": "<ast>*</ast> Crustaceans",
+    "commodity_category": "Seafood - Invertebrates",
+    "agg_score": 430
+  },
+  {
+    "commodity": "<ast>*</ast> Cucumbers",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 430
+  },
+  {
+    "commodity": "<ast>*</ast> Finfish, histamine-producing species",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 430
+  },
+  {
+    "commodity": "<ast>*</ast> Leafy greens",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 430
+  },
+  {
+    "commodity": "<ast>*</ast> Melons",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 430
+  },
+  {
+    "commodity": "<ast>*</ast> Tomatoes",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 430
+  },
+  {
+    "commodity": "<ast>*</ast> Vegetables other than leafy greens (fresh-cut)",
+    "commodity_category": "Produce - Fresh Cut",
+    "agg_score": 430
+  },
+  {
+    "commodity": "<ast>*</ast> Nut butters",
+    "commodity_category": "Nuts and Nut Products",
+    "agg_score": 420
+  },
+  {
+    "commodity": "<ast>*</ast> Sprouts",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 420
+  },
+  {
+    "commodity": "<ast>*</ast> Cheese (made from unpasteurized milk), other than hard cheese",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 410
+  },
+  {
+    "commodity": "<ast>*</ast> Leafy greens (fresh-cut)",
+    "commodity_category": "Produce - Fresh Cut",
+    "agg_score": 390
+  },
+  {
+    "commodity": "<ast>*</ast> Molluscan shellfish, bivalves",
+    "commodity_category": "Seafood - Invertebrates",
+    "agg_score": 380
+  },
+  {
+    "commodity": "<ast>*</ast> Finfish, species not associated with histamine or ciguatoxin",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 370
+  },
+  {
+    "commodity": "<ast>*</ast> Fruits (fresh-cut)",
+    "commodity_category": "Produce - Fresh Cut",
+    "agg_score": 370
+  },
+  {
+    "commodity": "<ast>*</ast> Peppers",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 370
+  },
+  {
+    "commodity": "<ast>*</ast> Tropical tree fruits",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 370
+  },
+  {
+    "commodity": "<ast>*</ast> Smoked finfish",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 360
+  },
+  {
+    "commodity": "<ast>*</ast> Finfish, species potentially contaminated with ciguatoxin",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 330
+  },
+  {
+    "commodity": "<ast>*</ast> RTE Deli salads",
+    "commodity_category": "Prepared Food - Refrigerated and Ready-to-Eat Salads",
+    "agg_score": 330
+  },
+  {
+    "commodity": "Flours (wheat or rice or soy)",
+    "commodity_category": "Whole & Milled Grains and Flours",
+    "agg_score": 310
+  },
+  {
+    "commodity": "Pastries",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 310
+  },
+  {
+    "commodity": "Pit fruits",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 310
+  },
+  {
+    "commodity": "Fish eggs",
+    "commodity_category": "Seafood - N.E.C.",
+    "agg_score": 300
+  },
+  {
+    "commodity": "Root and tuber vegetables",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 300
+  },
+  {
+    "commodity": "Spices",
+    "commodity_category": "Spices/Seasonings",
+    "agg_score": 300
+  },
+  {
+    "commodity": "Canned fruits and vegetables",
+    "commodity_category": "Acidified/LACF - N.E.C.",
+    "agg_score": 280
+  },
+  {
+    "commodity": "Ice cream",
+    "commodity_category": "Dairy - Ice Cream and Related",
+    "agg_score": 280
+  },
+  {
+    "commodity": "Vegetables (frozen)",
+    "commodity_category": "Frozen Foods",
+    "agg_score": 280
+  },
+  {
+    "commodity": "Crucifers",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 270
+  },
+  {
+    "commodity": "Fruit and vegetable juices (low-acid)",
+    "commodity_category": "Beverages - Juices",
+    "agg_score": 270
+  },
+  {
+    "commodity": "Milk (fluid and white and Grade-A pasteurized)",
+    "commodity_category": "Dairy - Milk, Butter, Cream",
+    "agg_score": 270
+  },
+  {
+    "commodity": "Salad kits",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 270
+  },
+  {
+    "commodity": "Sandwiches",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 270
+  },
+  {
+    "commodity": "Fruit and vegetable juices (high-acid)",
+    "commodity_category": "Beverages - Juices",
+    "agg_score": 263
+  },
+  {
+    "commodity": "Boxed cereals",
+    "commodity_category": "Breakfast Cereals",
+    "agg_score": 260
+  },
+  {
+    "commodity": "Finfish (reduced oxygen-packaged)",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 260
+  },
+  {
+    "commodity": "Berries (fresh)",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 253
+  },
+  {
+    "commodity": "Fresh or refrigerated soups",
+    "commodity_category": "Soup - not LACF",
+    "agg_score": 253
+  },
+  {
+    "commodity": "Canned seafood",
+    "commodity_category": "Acidified/LACF - N.E.C.",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Dips and spreads (dairy-based)",
+    "commodity_category": "Dairy - N.E.C.",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Fungi",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Pasta (fresh or refrigerated)",
+    "commodity_category": "Pasta - N.E.C.",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Potatoes (cooked)",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Salsa (fresh)",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Sauces",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Squid",
+    "commodity_category": "Seafood - Invertebrates",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Sushi",
+    "commodity_category": "Seafood - N.E.C.",
+    "agg_score": 250
+  },
+  {
+    "commodity": "Tropical fruits N.E.C.",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 250
+  },
+  {
+    "commodity": "<ast>*</ast> Herbs (fresh)",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 240
+  },
+  {
+    "commodity": "Bison",
+    "commodity_category": "Game Meats",
+    "agg_score": 240
+  },
+  {
+    "commodity": "Frog legs",
+    "commodity_category": "Seafood - N.E.C.",
+    "agg_score": 240
+  },
+  {
+    "commodity": "Grains",
+    "commodity_category": "Whole & Milled Grains and Flours",
+    "agg_score": 240
+  },
+  {
+    "commodity": "Ramen",
+    "commodity_category": "Soup - not LACF",
+    "agg_score": 240
+  },
+  {
+    "commodity": "Seeds meal or powder",
+    "commodity_category": "Seeds (Edible Seeds) and Seed Products",
+    "agg_score": 240
+  },
+  {
+    "commodity": "Squash, summer",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 240
+  },
+  {
+    "commodity": "Whole shelled tree nuts",
+    "commodity_category": "Nuts and Nut Products",
+    "agg_score": 240
+  },
+  {
+    "commodity": "Non-dairy milk",
+    "commodity_category": "Beverages - N.E.C.",
+    "agg_score": 235
+  },
+  {
+    "commodity": "Chips",
+    "commodity_category": "Snack Foods",
+    "agg_score": 233
+  },
+  {
+    "commodity": "Egg dishes",
+    "commodity_category": "Eggs",
+    "agg_score": 233
+  },
+  {
+    "commodity": "Trail mix and granola bars",
+    "commodity_category": "Snack Foods",
+    "agg_score": 231
+  },
+  {
+    "commodity": "Appetizers and prepared dishes",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Cakes",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Corn",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Cream (heavy or light or whipping)",
+    "commodity_category": "Dairy - Milk, Butter, Cream",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Finfish (cooked)",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Hummus",
+    "commodity_category": "Seeds (Edible Seeds) and Seed Products",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Jams and jellies",
+    "commodity_category": "Fruit and Fruit Products",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Milk (flavored)",
+    "commodity_category": "Dairy - Milk, Butter, Cream",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Noodles",
+    "commodity_category": "Pasta - N.E.C.",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Pome fruits",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Rice dishes",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Seed butters",
+    "commodity_category": "Seeds (Edible Seeds) and Seed Products",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Yogurt",
+    "commodity_category": "Dairy - Fermented dairy products other than cheese",
+    "agg_score": 230
+  },
+  {
+    "commodity": "Cheese (made from pasteurized milk), hard",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 225
+  },
+  {
+    "commodity": "Ice",
+    "commodity_category": "Beverages - N.E.C.",
+    "agg_score": 223
+  },
+  {
+    "commodity": "Bread and rolls (fresh and frozen)",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Chocolate candies and bars",
+    "commodity_category": "Confections/Candy with Chocolate",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Confections or coatings",
+    "commodity_category": "Confections/Candy Without Chocolate, Candy Specialties, and Chewing Gum",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Desserts fillings and toppings",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Dietary supplements",
+    "commodity_category": "Meal Replacement/Nutritional Food and Beverages",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Dried milk",
+    "commodity_category": "Dairy - Dried Milk Products",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Falafel",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Gums and thickeners",
+    "commodity_category": "Stabilizers, Emulsifiers, Flavors, Colors, and Texture Enhancers",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Microgreens",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Oatmeal",
+    "commodity_category": "Whole & Milled Grains and Flours",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Opossum",
+    "commodity_category": "Game Meats",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Pizza (frozen)",
+    "commodity_category": "Frozen Foods",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Powdered drinks",
+    "commodity_category": "Meal Replacement/Nutritional Food and Beverages",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Tea",
+    "commodity_category": "Beverages - Coffee and Teas",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Venison",
+    "commodity_category": "Game Meats",
+    "agg_score": 220
+  },
+  {
+    "commodity": "Salad dressings",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 215
+  },
+  {
+    "commodity": "Citrus",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 213
+  },
+  {
+    "commodity": "Energy shakes and drinks",
+    "commodity_category": "Meal Replacement/Nutritional Food and Beverages",
+    "agg_score": 213
+  },
+  {
+    "commodity": "Process fruits and vegetables",
+    "commodity_category": "Vegetable and Vegetable Products",
+    "agg_score": 213
+  },
+  {
+    "commodity": "Root vegetables (not eaten raw)",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 213
+  },
+  {
+    "commodity": "Bottled water",
+    "commodity_category": "Beverages - Soft Drinks and Waters",
+    "agg_score": 210
+  },
+  {
+    "commodity": "Coconut products (frozen)",
+    "commodity_category": "Frozen Foods",
+    "agg_score": 210
+  },
+  {
+    "commodity": "Gelatin",
+    "commodity_category": "Stabilizers, Emulsifiers, Flavors, Colors, and Texture Enhancers",
+    "agg_score": 210
+  },
+  {
+    "commodity": "Macaroni and cheese",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 210
+  },
+  {
+    "commodity": "Pasta (filled)",
+    "commodity_category": "Pasta - N.E.C.",
+    "agg_score": 210
+  },
+  {
+    "commodity": "RTE dinners",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 210
+  },
+  {
+    "commodity": "Smoothies",
+    "commodity_category": "Beverages - Juices",
+    "agg_score": 210
+  },
+  {
+    "commodity": "Condiments",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 203
+  },
+  {
+    "commodity": "Cookies",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 203
+  },
+  {
+    "commodity": "Snacks and snack kits",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 203
+  },
+  {
+    "commodity": "Alcoholic beverages",
+    "commodity_category": "Beverages - Alcoholic Beverages",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Coffee",
+    "commodity_category": "Beverages - Coffee and Teas",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Crackers",
+    "commodity_category": "Snack Foods",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Croutons",
+    "commodity_category": "Bakery - N.E.C.",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Fresh pods and legumes",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Fruits (frozen)",
+    "commodity_category": "Frozen Foods",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Gravies (liquid)",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Soups (canned)",
+    "commodity_category": "Acidified/LACF - N.E.C.",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Tofu and tofu products",
+    "commodity_category": "Vegetable and Vegetable Products",
+    "agg_score": 200
+  },
+  {
+    "commodity": "Bear",
+    "commodity_category": "Game Meats",
+    "agg_score": 190
+  },
+  {
+    "commodity": "Butter",
+    "commodity_category": "Dairy - Milk, Butter, Cream",
+    "agg_score": 190
+  },
+  {
+    "commodity": "Finfish (battered or breaded)",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 190
+  },
+  {
+    "commodity": "Fried foods",
+    "commodity_category": "Vegetable and Vegetable Products",
+    "agg_score": 190
+  },
+  {
+    "commodity": "Shell eggs (hard boiled)",
+    "commodity_category": "Eggs",
+    "agg_score": 190
+  },
+  {
+    "commodity": "Stem vegetables",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 190
+  },
+  {
+    "commodity": "Whey powder",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 190
+  },
+  {
+    "commodity": "Pasta (dried)",
+    "commodity_category": "Pasta - Dried Pasta",
+    "agg_score": 183
+  },
+  {
+    "commodity": "Guinea pig",
+    "commodity_category": "Game Meats",
+    "agg_score": 180
+  },
+  {
+    "commodity": "Meal shake and meal replacement products (raw)",
+    "commodity_category": "Meal Replacement/Nutritional Food and Beverages",
+    "agg_score": 180
+  },
+  {
+    "commodity": "Quail",
+    "commodity_category": "Game Meats",
+    "agg_score": 180
+  },
+  {
+    "commodity": "Avocado, processed",
+    "commodity_category": "Produce - Fresh Cut",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Cheese (made from unpasteurized milk), hard",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Cultured products (excluding yogurt)",
+    "commodity_category": "Dairy - Fermented dairy products other than cheese",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Fats and oils",
+    "commodity_category": "Oil/Margarine",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Gelatin desserts",
+    "commodity_category": "Snack Foods",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Grapes",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Grits",
+    "commodity_category": "Whole & Milled Grains and Flours",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Imitation meat product",
+    "commodity_category": "Vegetable Protein Products (simulated Meats)",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Pies",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Stuffings",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 170
+  },
+  {
+    "commodity": "Frozen meals",
+    "commodity_category": "Frozen Foods",
+    "agg_score": 165
+  },
+  {
+    "commodity": "Salads (fresh-cut)",
+    "commodity_category": "Produce - Fresh Cut",
+    "agg_score": 165
+  },
+  {
+    "commodity": "Batters and breading",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 163
+  },
+  {
+    "commodity": "Novelty snacks",
+    "commodity_category": "Snack Foods",
+    "agg_score": 163
+  },
+  {
+    "commodity": "Bakery mixes",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Beverage mixes",
+    "commodity_category": "Beverages - Beverage Bases",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Eggnog",
+    "commodity_category": "Dairy - N.E.C.",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Honey",
+    "commodity_category": "Sweeteners",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Hot chocolate",
+    "commodity_category": "Beverages - N.E.C.",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Infant formula",
+    "commodity_category": "Meal Replacement/Nutritional Food and Beverages",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Peanuts",
+    "commodity_category": "Nuts and Nut Products",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Rabbit",
+    "commodity_category": "Game Meats",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Seal",
+    "commodity_category": "Game Meats",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Seeds (shelled)",
+    "commodity_category": "Seeds (Edible Seeds) and Seed Products",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Semi-preserved fish",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Starches",
+    "commodity_category": "Stabilizers, Emulsifiers, Flavors, Colors, and Texture Enhancers",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Vegetables (dried)",
+    "commodity_category": "Vegetable and Vegetable Products",
+    "agg_score": 160
+  },
+  {
+    "commodity": "Guacamole",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 155
+  },
+  {
+    "commodity": "Fruits (dried)",
+    "commodity_category": "Fruit and Fruit Products",
+    "agg_score": 151
+  },
+  {
+    "commodity": "Baby food",
+    "commodity_category": "Acidified/LACF - Baby (Infant and Junior) Food Products",
+    "agg_score": 150
+  },
+  {
+    "commodity": "Cheese sauce (shelf-stable)",
+    "commodity_category": "Acidified/LACF - N.E.C.",
+    "agg_score": 150
+  },
+  {
+    "commodity": "Corn meal",
+    "commodity_category": "Whole & Milled Grains and Flours",
+    "agg_score": 150
+  },
+  {
+    "commodity": "Dips (non dairy-based)",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 150
+  },
+  {
+    "commodity": "Finfish (dried or salted)",
+    "commodity_category": "Seafood - N.E.C.",
+    "agg_score": 150
+  },
+  {
+    "commodity": "Pasta dishes",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 150
+  },
+  {
+    "commodity": "Pudding",
+    "commodity_category": "Snack Foods",
+    "agg_score": 150
+  },
+  {
+    "commodity": "Condensed milk",
+    "commodity_category": "Dairy - Milk, Butter, Cream",
+    "agg_score": 143
+  },
+  {
+    "commodity": "Dough",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 143
+  },
+  {
+    "commodity": "Flavorings",
+    "commodity_category": "Stabilizers, Emulsifiers, Flavors, Colors, and Texture Enhancers",
+    "agg_score": 143
+  },
+  {
+    "commodity": "Popcorn",
+    "commodity_category": "Snack Foods",
+    "agg_score": 143
+  },
+  {
+    "commodity": "Buttermilk",
+    "commodity_category": "Dairy - Milk, Butter, Cream",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Dry instant breakfast",
+    "commodity_category": "Meal Replacement/Nutritional Food and Beverages",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Dry powder dips",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Granola",
+    "commodity_category": "Breakfast Cereals",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Instant cereals",
+    "commodity_category": "Breakfast Cereals",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Macaroni",
+    "commodity_category": "Pasta - N.E.C.",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Medical foods",
+    "commodity_category": "Meal Replacement/Nutritional Food and Beverages",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Pasta (frozen)",
+    "commodity_category": "Pasta - N.E.C.",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Pretzels",
+    "commodity_category": "Snack Foods",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Salt",
+    "commodity_category": "Spices/Seasonings",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Soy and egg lecithin",
+    "commodity_category": "Stabilizers, Emulsifiers, Flavors, Colors, and Texture Enhancers",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Sugar",
+    "commodity_category": "Sweeteners",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Sugar crops",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Tortilla",
+    "commodity_category": "Bakery - N.E.C.",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Whale",
+    "commodity_category": "Game Meats",
+    "agg_score": 140
+  },
+  {
+    "commodity": "Dry soup mixes",
+    "commodity_category": "Soup - not LACF",
+    "agg_score": 135
+  },
+  {
+    "commodity": "Boar",
+    "commodity_category": "Game Meats",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Chocolate products other than candy",
+    "commodity_category": "Chocolate and Cocoa Products",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Frosting or icing",
+    "commodity_category": "Confections/Candy Without Chocolate, Candy Specialties, and Chewing Gum",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Hydrolyzed vegetable proteins",
+    "commodity_category": "Stabilizers, Emulsifiers, Flavors, Colors, and Texture Enhancers",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Imitation cheese, non-milk",
+    "commodity_category": "Commodity Category N.E.C.",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Octopus",
+    "commodity_category": "Seafood - N.E.C.",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Soft drinks",
+    "commodity_category": "Beverages - Soft Drinks and Waters",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Sorbet (frozen)",
+    "commodity_category": "Snack Foods",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Waffles and toasts",
+    "commodity_category": "Bakery - N.E.C.",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Yeast or yeast extracts",
+    "commodity_category": "Stabilizers, Emulsifiers, Flavors, Colors, and Texture Enhancers",
+    "agg_score": 130
+  },
+  {
+    "commodity": "Alligator",
+    "commodity_category": "Seafood - N.E.C.",
+    "agg_score": 120
+  },
+  {
+    "commodity": "Marinades",
+    "commodity_category": "Dressings/Sauces/Gravies",
+    "agg_score": 120
+  },
+  {
+    "commodity": "Canned broth, chicken or beef",
+    "commodity_category": "Acidified/LACF - N.E.C.",
+    "agg_score": 110
+  },
+  {
+    "commodity": "Chocolate fudge",
+    "commodity_category": "Confections/Candy with Chocolate",
+    "agg_score": 110
+  },
+  {
+    "commodity": "Egg rolls",
+    "commodity_category": "Prepared Foods - N.E.C.",
+    "agg_score": 110
+  },
+  {
+    "commodity": "Imitation bacon",
+    "commodity_category": "Commodity Category N.E.C.",
+    "agg_score": 110
+  },
+  {
+    "commodity": "Milk (shelf-stable, not condensed)",
+    "commodity_category": "Acidified/LACF - N.E.C.",
+    "agg_score": 110
+  },
+  {
+    "commodity": "Nut meal and powder",
+    "commodity_category": "Nuts and Nut Products",
+    "agg_score": 110
+  },
+  {
+    "commodity": "Snails",
+    "commodity_category": "Seafood - N.E.C.",
+    "agg_score": 110
+  },
+  {
+    "commodity": "Apple sauce",
+    "commodity_category": "Fruit and Fruit Products",
+    "agg_score": 90
+  },
+  {
+    "commodity": "Pancakes",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 90
+  },
+  {
+    "commodity": "Biscuits",
+    "commodity_category": "Bakery Products, Dough, and Bakery Mixes",
+    "agg_score": 80
+  },
+  {
+    "commodity": "Diet and nutritional drinks (shelf-stable)",
+    "commodity_category": "Acidified/LACF - N.E.C.",
+    "agg_score": 70
+  },
+  {
+    "commodity": "Apple butter",
+    "commodity_category": "Fruit and Fruit Products",
+    "agg_score": 60
+  },
+  {
+    "commodity": "Flavored drink syrups",
+    "commodity_category": "Beverages - Beverage Bases",
+    "agg_score": 40
+  },
+  {
+    "commodity": "Non-dairy beverages",
+    "commodity_category": "Beverages - N.E.C.",
+    "agg_score": 40
+  },
+  {
+    "commodity": "Apple juice concentrate",
+    "commodity_category": "Fruit and Fruit Products",
+    "agg_score": 30
+  }
+]

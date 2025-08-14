@@ -1,0 +1,117 @@
+[
+  {
+    "commodity": "Cheese (made from pasteurized milk), soft ripened or semi-soft",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 490
+  },
+  {
+    "commodity": "Shell Eggs",
+    "commodity_category": "Eggs",
+    "agg_score": 450
+  },
+  {
+    "commodity": "Cheese (made from pasteurized milk), fresh soft or soft unripened",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 430
+  },
+  {
+    "commodity": "Crustaceans",
+    "commodity_category": "Seafood - Invertebrates",
+    "agg_score": 430
+  },
+  {
+    "commodity": "Cucumbers",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 430
+  },
+  {
+    "commodity": "Leafy Greens",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 430
+  },
+  {
+    "commodity": "Melons",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 430
+  },
+  {
+    "commodity": "Finfish, histamine-producing species",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 430
+  },
+  {
+    "commodity": "Tomatoes",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 430
+  },
+  {
+    "commodity": "Vegetables other than leafy greens (fresh-cut)",
+    "commodity_category": "Produce - Fresh Cut",
+    "agg_score": 430
+  },
+  {
+    "commodity": "Nut Butters",
+    "commodity_category": "Nuts and Nut Products",
+    "agg_score": 420
+  },
+  {
+    "commodity": "Sprouts",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 420
+  },
+  {
+    "commodity": "Cheese (made from unpasteurized milk), other than hard cheese",
+    "commodity_category": "Dairy - Cheese and Cheese Products",
+    "agg_score": 410
+  },
+  {
+    "commodity": "Leafy Greens (fresh-cut)",
+    "commodity_category": "Produce - Fresh Cut",
+    "agg_score": 390
+  },
+  {
+    "commodity": "Molluscan Shellfish, bivalves",
+    "commodity_category": "Seafood - Invertebrates",
+    "agg_score": 380
+  },
+  {
+    "commodity": "Finfish, species not associated with histamine or ciguatoxin",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 370
+  },
+  {
+    "commodity": "Fruits (fresh-cut)",
+    "commodity_category": "Produce - Fresh Cut",
+    "agg_score": 370
+  },
+  {
+    "commodity": "Peppers",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 370
+  },
+  {
+    "commodity": "Tropical Tree Fruits",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 370
+  },
+  {
+    "commodity": "Smoked Finfish",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 360
+  },
+  {
+    "commodity": "Finfish, species potentially contaminated with ciguatoxin",
+    "commodity_category": "Seafood - Finfish",
+    "agg_score": 330
+  },
+  {
+    "commodity": "RTE Deli Salads",
+    "commodity_category": "Prepared Food - Refrigerated and Ready-to-Eat Salads",
+    "agg_score": 330
+  },
+  {
+    "commodity": "Herbs (fresh)",
+    "commodity_category": "Produce - RAC",
+    "agg_score": 240
+  }
+]
